@@ -1,29 +1,28 @@
-name: Documentation
+name: Check documentation
+
 on:
-  push:
-    branches:
-      - master
-      - main
+  pull_request:
+    branches: [master, main]
+  workflow_call:
+
 permissions:
   contents: read
-  pages: write
-  id-token: write
+
 jobs:
-  deploy:
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+  build:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/configure-pages@v5
       - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
       - uses: actions/setup-python@v5
         with:
-          python-version: 3.x
-      - run: pip install zensical
-      - run: zensical build --clean 
+          python-version-file: .python-version
+      - run: python -m pip install uv==0.13.13
+      - run: uv run --locked python -m unittest discover -s tests
+      - run: uv run --locked zensical build --clean
+      - run: uv run --locked python scripts/check_site.py
       - uses: actions/upload-pages-artifact@v4
+        if: github.event_name == 'push'
         with:
           path: site
-      - uses: actions/deploy-pages@v4
-        id: deployment

@@ -95,7 +95,7 @@ graph LR
 - **子生成器**：从 `yield from` 表达式中 `<iterable>` 部分获取的生成器
 - **调用方**：调用委派生成器的客户端代码
 
-![img](https://mcode-1253212768.cos.ap-beijing.myqcloud.com/20181226144528648.png)
+![yield from 在调用方和子生成器之间传递数据](https://mcode-1253212768.cos.ap-beijing.myqcloud.com/20181226144528648.png){ loading=lazy }
 
 委派生成器在 `yield from` 表达式处暂停时，调用方可以直接把数据发给子生成器，子生成器再把结果直接发回给调用方。子生成器返回之后，解释器会抛出 StopIteration 异常，并把返回值附加到异常对象上，此时委派生成器会恢复。
 

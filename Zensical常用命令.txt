@@ -1,13 +1,27 @@
-启动服务
-uv run zensical serve
+从仓库根目录运行。推荐使用 main.py，它在临时目录构建，不覆盖已有 site/。
 
-构建
-uv run zensical build
+本机预览快照（修改文章后按 Ctrl+C，再运行一次）
+uv run --locked python main.py --preview
 
-升级版本
-With an existing lock file, uv will stick to previous versions until you explicitly upgrade them. Run the following, replacing <version> with the version you want to upgrade to.
-uv lock --upgrade-package zensical
+端口被占用时自动选一个空闲端口
+uv run --locked python main.py --preview --port 0
 
-To show the currently installed version, use:
+只检查当前源码，不启动预览
+uv run --locked python main.py
+
+校验规则的离线回归测试
+uv run --locked python -m unittest discover -s tests
+
+以下命令只建议在一次性副本中使用，原仓库的 site/ 有已跟踪文件。
+热更新预览（按 Ctrl+C 停止）
+uv run --locked zensical serve
+
+重新构建并检查已有产物
+uv run --locked zensical build --clean
+uv run --locked python scripts/check_site.py
+
+查看已安装的 Zensical 版本
 uv pip show zensical
 
+仅在需要升级时运行，随后检查 uv.lock 并重复测试和构建
+uv lock --upgrade-package zensical

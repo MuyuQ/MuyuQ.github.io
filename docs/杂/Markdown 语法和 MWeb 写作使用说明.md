@@ -20,13 +20,11 @@ Markdown 语法：
 ###### 第六级标题 `<h6>` 
 ```
 
-效果如下：
+在 MWeb 预览中，下面三行分别显示为一级、二级和六级标题。这里保留对应的标签，避免把示例混进文章目录。
 
-# 第一级标题 `<h1>` 
-## 第二级标题 `<h2>` 
-###### 第六级标题 `<h6>` 
-
-
+<p id="h1"><strong>第一级标题</strong> <code>&lt;h1&gt;</code></p>
+<p id="h2"><strong>第二级标题</strong> <code>&lt;h2&gt;</code></p>
+<p id="h6"><small>第六级标题 <code>&lt;h6&gt;</code></small></p>
 
 ## 强调
 
@@ -123,13 +121,11 @@ Markdown 语法：
 `Control + Shift + I` 可插入 Markdown 语法。
 如果是 MWeb 的文档库中的文档，还可以用拖放图片、`CMD + V` 粘贴、`CMD + Option + I` 导入这三种方式来添加图片。
 
-效果如下：
+在 MWeb 预览中，图片会显示在插入的位置。[查看示例原图](http://zh.mweb.im/asset/img/set-up-git.gif)
 
-![GitHub set up](http://zh.mweb.im/asset/img/set-up-git.gif)
+要把图片宽度设为 140，在图片描述后加上 `-w140`。这是 MWeb 的扩展语法，其他编辑器不一定支持。
 
-MWeb 引入了特别的语法来设置图片宽度，方法是在图片描述后加 `-w + 图片宽度` 即可。比如说要设置上面的图片宽度为 140，语法如下：
-
-![GitHub set up-w140](http://zh.mweb.im/asset/img/set-up-git.gif)
+`![GitHub set up-w140](http://zh.mweb.im/asset/img/set-up-git.gif)`
 
 ## 链接
 

@@ -8,3 +8,12 @@ wheels/
 
 # Virtual environments
 .venv
+
+# Zensical local build cache (site/ contains tracked historical files)
+/.cache/
+
+# Local temp / tool artifacts
+/%TEMP%/
+/nul
+/.zcode/
+/.zcodeignore

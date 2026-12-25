@@ -145,7 +145,7 @@ location / {
 
 **方案1：** 采用其他 HTTP 头信息控制访问 —— `http_x_forwarded_for`
 
-![](http://ojho2g8px.bkt.clouddn.com/WX20180312-111918@2x.png)
+[原图：请求经过多层代理时的地址顺序](http://ojho2g8px.bkt.clouddn.com/WX20180312-111918@2x.png)
 
 ```shell
 http_x_forwarded_for = Client IP, Proxy(1) IP, Proxy(2) IP...

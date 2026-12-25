@@ -1,7 +1,7 @@
 [project]
 name = "zensical-blog"
 version = "0.1.0"
-description = "Add your description here"
+description = "Mcode 的技术笔记与生活记录，使用 Zensical 构建静态博客。"
 readme = "README.md"
 requires-python = ">=3.14"
 dependencies = [

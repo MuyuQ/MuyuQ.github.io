@@ -63,7 +63,7 @@ gzip 对文本的压缩效果很好，对图片的压缩效果一般。
 
 当 max-age <= 0 时，就要求每次请求都需要服务器检查是否过期。即使服务器端设置了 max-age，浏览器为了实时更新，可能会将 request 里的 max-age 设置为 0。
 
-![](http://ojho2g8px.bkt.clouddn.com/WX20180312-121814@2x.png)
+[原图：浏览器缓存与服务器校验过程](http://ojho2g8px.bkt.clouddn.com/WX20180312-121814@2x.png)
 
 ### expires 配置
 

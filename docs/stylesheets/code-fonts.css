@@ -1,0 +1,6 @@
+/* 保留主题和 Windows、macOS 的原有优先级。部分 Linux 环境在断网时
+   无法从通用 monospace 找到可用字形，因此先尝试两种本地字体。 */
+body {
+  --md-code-font-family: var(--md-code-font, _), SFMono-Regular, Consolas, Menlo,
+    "DejaVu Sans Mono", "Noto Sans Mono", monospace;
+}

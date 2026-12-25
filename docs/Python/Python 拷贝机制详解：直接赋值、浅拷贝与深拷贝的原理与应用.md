@@ -8,15 +8,15 @@
 
 **1. b = a：赋值引用**，a 和 b 都指向同一个对象。
 
-![img](https://mcode-1253212768.cos.ap-beijing.myqcloud.com/1489720931-7116-4AQC6-20201019213854553.png)
+![直接赋值：两个变量指向同一个对象](https://mcode-1253212768.cos.ap-beijing.myqcloud.com/1489720931-7116-4AQC6-20201019213854553.png)
 
 **2. b = a.copy()：浅拷贝**，a 和 b 是独立的对象，但它们的子对象仍然指向同一对象（即子对象仍为引用）。
 
-![img](https://mcode-1253212768.cos.ap-beijing.myqcloud.com/1489720930-6827-Vtk4m-20201019213909150.png)
+![浅拷贝：两个容器共享内部对象](https://mcode-1253212768.cos.ap-beijing.myqcloud.com/1489720930-6827-Vtk4m-20201019213909150.png)
 
 **3. b = copy.deepcopy(a)：深拷贝**，完整拷贝父对象及其所有子对象，a 和 b 完全独立。
 
-![img](https://mcode-1253212768.cos.ap-beijing.myqcloud.com/1489720930-5882-BO4qO.png)
+![深拷贝：外层容器和内部的可变对象分别复制](https://mcode-1253212768.cos.ap-beijing.myqcloud.com/1489720930-5882-BO4qO.png)
 
 ## 更多实例
 

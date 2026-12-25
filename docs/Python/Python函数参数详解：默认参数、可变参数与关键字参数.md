@@ -362,11 +362,11 @@ graph TB
     A --> D[可变参数*args]
     A --> E[命名关键字参数]
     A --> F[关键字参数**kwargs]
-    B --> G[例如: def func(a, b)]
-    C --> H[例如: def func(a, b=2)]
-    D --> I[例如: def func(a, b=2, *args)]
-    E --> J[例如: def func(a, b=2, *args, c, d)]
-    F --> K[例如: def func(a, b=2, *args, c, d, **kwargs)]
+    B --> G["例如: def func(a, b)"]
+    C --> H["例如: def func(a, b=2)"]
+    D --> I["例如: def func(a, b=2, *args)"]
+    E --> J["例如: def func(a, b=2, *args, c, d)"]
+    F --> K["例如: def func(a, b=2, *args, c, d, **kwargs)"]
 ```
 
 ## 核心要点总结

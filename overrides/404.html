@@ -1,0 +1,14 @@
+{% extends "main.html" %}
+
+{% block htmltitle %}
+  <title>页面未找到 · {{ config.site_name }}</title>
+{% endblock %}
+
+{% block extrahead %}
+  <meta name="robots" content="noindex">
+{% endblock %}
+
+{% block content %}
+  <h1 id="__skip" tabindex="-1">404：找不到这个页面</h1>
+  <p>链接可能有误，或者文章已经换了位置。试试站内搜索，或<a href="{{ '' | url }}">回到首页</a>。</p>
+{% endblock %}
